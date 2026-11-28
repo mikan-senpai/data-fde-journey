@@ -1,0 +1,9 @@
+{
+  "name": "Data FDE Journey",
+  "short_name": "FDE Tracker",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#0b1220",
+  "description": "Personal 12-week Data FDE learning and portfolio tracker."
+}
