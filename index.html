@@ -1,37 +1,87 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-type="software" data-radius="soft" data-buttons="solid" data-motion="subtle">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="theme-color" content="#0b1220" />
-  <meta name="description" content="A personal progress dashboard for the 12-week Data FDE learning journey." />
+  <meta name="theme-color" content="#f4f2ec" />
+  <meta name="description" content="A 12-week learning dashboard for building practical data engineering and forward deployed engineering skills." />
+  <meta property="og:title" content="Data FDE Journey — Learning Dashboard" />
+  <meta property="og:description" content="Track the skills, projects and delivery practice for a 12-week Data FDE programme." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary" />
   <link rel="manifest" href="/manifest.webmanifest" />
   <link rel="stylesheet" href="/styles.css" />
-  <title>Data FDE Journey — Progress Dashboard</title>
+  <title>Data FDE Journey: Learning Dashboard</title>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   <div class="app-shell">
     <header class="topbar">
-      <a class="brand" href="/" aria-label="Data FDE Journey home"><span class="brand-mark">F</span><span>DATA FDE JOURNEY</span></a>
+      <a class="brand" href="/" aria-label="Data FDE Journey home">
+        <span class="brand-mark" aria-hidden="true">F</span>
+        <span class="brand-name">FIELD NOTES<span> / DATA FDE</span></span>
+      </a>
+      <nav class="top-nav" aria-label="Main navigation">
+        <a href="#roadmap">Roadmap</a>
+        <a href="#projects">Projects</a>
+        <a href="#weekly-log">Study log</a>
+      </nav>
       <span class="local-badge"><i></i> Personal workspace</span>
     </header>
 
-    <main>
-      <section class="hero">
-        <div class="eyebrow">12-WEEK BUILD PROGRAMME</div>
-        <h1>Build. Ship. <span>Become a Data FDE.</span></h1>
-        <p>A practical learning and portfolio tracker — from enterprise data integration to applied AI and customer-facing delivery.</p>
-        <div class="hero-meta"><span>◷ 6 hours / week</span><span>·</span><span>12 weeks</span><span>·</span><span>3 portfolio projects</span></div>
+    <main id="main">
+      <section class="hero" data-enter>
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-mark"></span> YOUR 12-WEEK BUILD PLAN</div>
+          <h1>Data FDE<br><span>learning dashboard</span></h1>
+          <p class="hero-lead">A practical path from data pipelines to customer-facing AI systems. Learn the foundations, ship three projects and build evidence of your work.</p>
+          <div class="hero-facts">
+            <span><b>12</b> weeks</span><span><b>36</b> milestones</span><span><b>3</b> portfolio builds</span>
+          </div>
+        </div>
+        <div class="hero-art" role="img" aria-label="Diagram showing a data source flowing through ingestion and transformation into a customer-facing application">
+          <div class="diagram-top"><span>REFERENCE ARCHITECTURE</span><span class="live-indicator">● TRACK</span></div>
+          <div class="pipeline">
+            <div class="pipe-node source-node"><span class="node-icon">↗</span><b>Source</b><small>API / files</small></div>
+            <div class="pipe-link"><i></i></div>
+            <div class="pipe-node"><span class="node-icon">↓</span><b>Ingest</b><small>AWS / Python</small></div>
+            <div class="pipe-link"><i></i></div>
+            <div class="pipe-node"><span class="node-icon">◇</span><b>Model</b><small>Snowflake / dbt</small></div>
+            <div class="pipe-link"><i></i></div>
+            <div class="pipe-node output-node"><span class="node-icon">▣</span><b>Deliver</b><small>Apps / AI</small></div>
+          </div>
+          <div class="diagram-foot"><span>01 — INTEGRATION</span><span>02 — APPLIED AI</span><span>03 — DELIVERY</span></div>
+          <div class="art-index">DFE / 001</div>
+        </div>
       </section>
 
-      <section class="stats-grid" aria-label="Progress overview">
-        <article class="stat-card primary-stat"><div class="stat-label">OVERALL PROGRESS</div><div class="stat-value" id="overallPercent">0%</div><div class="progress-track"><div id="overallBar" class="progress-fill"></div></div><div class="stat-foot" id="taskSummary">0 of 36 tasks completed</div></article>
-        <article class="stat-card"><div class="stat-label">WEEKS COMPLETED</div><div class="stat-value" id="weeksDone">0<span class="stat-unit"> / 12</span></div><div class="stat-foot">Based on completed weekly goals</div></article>
-        <article class="stat-card"><div class="stat-label">STUDY TIME LOGGED</div><div class="stat-value" id="hoursLogged">0<span class="stat-unit"> hrs</span></div><div class="stat-foot">Your recorded learning time</div></article>
+      <section class="overview" aria-label="Progress overview">
+        <div class="overview-heading"><span class="eyebrow">PROGRAMME STATUS</span><span class="as-of">Updated as you work</span></div>
+        <div class="stats-grid">
+          <article class="stat-card stat-primary">
+            <div class="stat-top"><span class="stat-label">Overall progress</span><span class="stat-icon">↗</span></div>
+            <div class="stat-value" id="overallPercent">0%</div>
+            <div class="progress-track"><div id="overallBar" class="progress-fill"></div></div>
+            <div class="stat-foot" id="taskSummary">0 of 48 tasks completed</div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top"><span class="stat-label">Weeks completed</span><span class="stat-icon">◷</span></div>
+            <div class="stat-value" id="weeksDone">0<span class="stat-unit"> / 12</span></div>
+            <div class="stat-foot">All weekly milestones checked</div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top"><span class="stat-label">Study time logged</span><span class="stat-icon">⌁</span></div>
+            <div class="stat-value" id="hoursLogged">0<span class="stat-unit"> hrs</span></div>
+            <div class="stat-foot">Hours recorded in your study log</div>
+          </article>
+        </div>
       </section>
 
-      <section class="section-block">
-        <div class="section-heading"><div><div class="eyebrow">YOUR LEARNING PATH</div><h2>12-week roadmap</h2></div><div class="legend"><span><i class="dot done"></i> Done</span><span><i class="dot active"></i> In progress</span><span><i class="dot"></i> Not started</span></div></div>
+      <section class="section-block" id="roadmap">
+        <div class="section-heading">
+          <div><div class="eyebrow">THE LEARNING PATH</div><h2>12-week roadmap</h2><p class="section-intro">Work through each week, then mark the task when you can demonstrate it.</p></div>
+          <div class="legend"><span><i class="dot done"></i> Done</span><span><i class="dot active"></i> In progress</span><span><i class="dot"></i> Not started</span></div>
+        </div>
         <div class="phase-tabs" id="phaseTabs">
           <button class="phase-tab selected" data-phase="all">All weeks <b>12</b></button>
           <button class="phase-tab" data-phase="1">01 · Integration <b>4</b></button>
@@ -41,32 +91,47 @@
         <div id="weeksList" class="weeks-list"></div>
       </section>
 
-      <section class="section-block projects-section">
-        <div class="section-heading"><div><div class="eyebrow">PORTFOLIO OUTPUTS</div><h2>Build three real projects</h2></div></div>
+      <section class="section-block projects-section" id="projects">
+        <div class="section-heading">
+          <div><div class="eyebrow">PORTFOLIO OUTPUTS</div><h2>Three projects to ship</h2><p class="section-intro">Each build turns a group of skills into something you can show and explain.</p></div>
+          <span class="section-count">03 BUILDS</span>
+        </div>
         <div class="project-grid">
-          <a class="project-card" href="https://github.com/mikan-senpai/data-fde-journey/tree/master/projects/enterprise-data-integration"><span class="project-number">PROJECT 01</span><h3>Enterprise Data Integration</h3><p>API ingestion, S3, Snowflake, dbt, data quality and operational reliability.</p><span class="project-link">View specification ↗</span></a>
-          <a class="project-card" href="https://github.com/mikan-senpai/data-fde-journey/tree/master/projects/ai-data-assistant"><span class="project-number">PROJECT 02</span><h3>AI Data Assistant</h3><p>RAG, metadata tools, guarded read-only SQL and evaluation.</p><span class="project-link">View specification ↗</span></a>
-          <a class="project-card" href="https://github.com/mikan-senpai/data-fde-journey/tree/master/projects/data-migration-platform"><span class="project-number">PROJECT 03</span><h3>Data Migration Platform</h3><p>Source profiling, mapping, repeatable loads and reconciliation.</p><span class="project-link">View specification ↗</span></a>
+          <a class="project-card" href="https://github.com/mikan-senpai/data-fde-journey/tree/master/projects/enterprise-data-integration">
+            <div class="project-top"><span class="project-number">PROJECT 01</span><span class="project-arrow">↗</span></div>
+            <div class="project-visual visual-ingest"><span class="visual-chip">API</span><i></i><span class="visual-chip">S3</span><i></i><span class="visual-chip">dbt</span></div>
+            <h3>Enterprise data integration</h3><p>API ingestion, S3, Snowflake, dbt, data quality and operational reliability.</p><span class="project-link">Open project specification <b>↗</b></span>
+          </a>
+          <a class="project-card" href="https://github.com/mikan-senpai/data-fde-journey/tree/master/projects/ai-data-assistant">
+            <div class="project-top"><span class="project-number">PROJECT 02</span><span class="project-arrow">↗</span></div>
+            <div class="project-visual visual-ai"><span class="visual-chip">DOCS</span><i></i><span class="visual-chip">RAG</span><i></i><span class="visual-chip">SQL</span></div>
+            <h3>AI data assistant</h3><p>RAG, metadata tools, guarded read-only SQL and evaluation.</p><span class="project-link">Open project specification <b>↗</b></span>
+          </a>
+          <a class="project-card" href="https://github.com/mikan-senpai/data-fde-journey/tree/master/projects/data-migration-platform">
+            <div class="project-top"><span class="project-number">PROJECT 03</span><span class="project-arrow">↗</span></div>
+            <div class="project-visual visual-migrate"><span class="visual-chip">MAP</span><i></i><span class="visual-chip">LOAD</span><i></i><span class="visual-chip">CHECK</span></div>
+            <h3>Data migration platform</h3><p>Source profiling, mapping, repeatable loads and reconciliation.</p><span class="project-link">Open project specification <b>↗</b></span>
+          </a>
         </div>
       </section>
 
-      <section class="section-block log-section">
-        <div class="section-heading"><div><div class="eyebrow">WEEKLY REVIEW</div><h2>Log your learning</h2></div></div>
+      <section class="section-block log-section" id="weekly-log">
+        <div class="section-heading"><div><div class="eyebrow">WEEKLY REVIEW</div><h2>Study log</h2><p class="section-intro">Record what you worked on and keep a trail of your progress.</p></div></div>
         <form id="logForm" class="log-form">
           <label>Week<select id="logWeek" required></select></label>
           <label>Hours studied<input id="logHours" type="number" min="0" max="24" step="0.25" placeholder="e.g. 1.5" required /></label>
-          <label class="wide-field">What did you work on?<textarea id="logNote" rows="3" placeholder="Topics, tasks completed, blockers, useful notes…"></textarea></label>
-          <button class="button button-primary" type="submit">Save study log</button>
+          <label class="wide-field">Session notes<textarea id="logNote" rows="3" placeholder="Topics, tasks completed, blockers, useful notes…"></textarea></label>
+          <button class="button button-primary" type="submit">Save study session <span>↗</span></button>
         </form>
         <div id="logsList" class="logs-list"></div>
       </section>
 
       <section class="section-block data-section">
-        <div><div class="eyebrow">YOUR DATA</div><h2>Keep your progress safe</h2><p class="muted">Progress is saved in this browser on this device. Export a backup regularly if you want to move it to another device.</p></div>
+        <div class="data-copy"><div class="eyebrow">LOCAL DATA</div><h2>Back up your progress</h2><p class="muted">Your progress is stored in this browser on this device. Export a backup before switching devices or clearing browser data.</p></div>
         <div class="data-actions"><button id="exportBtn" class="button button-secondary">↓ Export backup</button><label class="button button-secondary import-button">↑ Import backup<input id="importInput" type="file" accept="application/json,.json" hidden /></label><button id="resetBtn" class="button button-quiet">Reset progress</button></div>
       </section>
     </main>
-    <footer><span>DATA FDE JOURNEY</span><span>Plan and project specs live in <a href="https://github.com/mikan-senpai/data-fde-journey">GitHub ↗</a></span></footer>
+    <footer><span class="footer-brand">FIELD NOTES / DATA FDE</span><span>Learning plan and project specifications · <a href="https://github.com/mikan-senpai/data-fde-journey">GitHub ↗</a></span></footer>
   </div>
   <script src="/app.js"></script>
 </body>
